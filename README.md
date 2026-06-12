@@ -2,7 +2,7 @@
 
 # Hello there, I'm Mohammad
 
-### .NET Developer | ASP.NET Core | Backend Development
+### .NET Developer | ASP.NET Core | Blazor
 
 [![Website](https://img.shields.io/badge/Website-Portfolio-blue)](https://mohammadsajjadian.ir)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue)](https://linkedin.com/in/mohammadsajjadian)
