@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello there, I'm Mohammad 👋
+# Hello there, I'm Mohammad
 
 ### .NET Developer | ASP.NET Core | Backend Development
 
@@ -23,7 +23,7 @@ I enjoy working on software architecture, clean code principles, and building sc
 
 Currently, I’m focused on strengthening backend engineering skills, improving system design knowledge, and contributing to open-source projects in the .NET ecosystem.
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Language & Technologies:
 
