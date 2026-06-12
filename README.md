@@ -1,12 +1,14 @@
+<div align="center">
+
 # Hello there, I'm Mohammad 👋
 
-### .NET Developer | ASP.NET Core | Blazor
+### .NET Developer | ASP.NET Core | Backend Development
 
 [![Website](https://img.shields.io/badge/Website-Portfolio-blue)](https://mohammadsajjadian.ir)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue)](https://linkedin.com/in/mohammadsajjadian)
 [![NuGet](https://img.shields.io/badge/NuGet-Packages-green)](https://www.nuget.org/profiles/madmammad)
 
----
+</div>
 
 I'm a .NET Developer focused on ASP.NET Core and backend-focused web development.
 
@@ -20,8 +22,6 @@ I design and build full-stack applications, reusable components, and open-source
 I enjoy working on software architecture, clean code principles, and building scalable systems.
 
 Currently, I’m focused on strengthening backend engineering skills, improving system design knowledge, and contributing to open-source projects in the .NET ecosystem.
-
----
 
 ## 🛠 Tech Stack
 
@@ -63,4 +63,6 @@ Currently, I’m focused on strengthening backend engineering skills, improving 
   <img src="https://skillicons.dev/icons?i=visualstudio" />
 </a>
 
-Feel free to reach out via LinkedIn or explore my projects and NuGet packages.
+<div align="center">
+<em>Feel free to reach out via LinkedIn or explore my projects and NuGet packages.</em>
+</div>
